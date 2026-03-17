@@ -1,0 +1,57 @@
+{
+    "name": "houlokmah/laravel-tenancy-batch-fix",
+    "description": "Fixes the DatabaseBatchRepository stale connection singleton problem in multi-tenant Laravel apps using stancl/tenancy",
+    "keywords": [
+        "laravel",
+        "tenancy",
+        "multi-tenant",
+        "batch",
+        "queue",
+        "DatabaseBatchRepository",
+        "stancl"
+    ],
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "houlokmah",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.0",
+        "illuminate/bus": "^10.0|^11.0|^12.0",
+        "illuminate/queue": "^10.0|^11.0|^12.0",
+        "illuminate/support": "^10.0|^11.0|^12.0",
+        "stancl/tenancy": "^3.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0|^9.0|^10.0",
+        "phpunit/phpunit": "^10.0|^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Houlokmah\\TenancyBatchFix\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Houlokmah\\TenancyBatchFix\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Houlokmah\\TenancyBatchFix\\TenancyBatchFixServiceProvider"
+            ]
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "scripts": {
+        "test": "vendor/bin/phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
